@@ -33,9 +33,3 @@
 - **ポップな4つの配色テーマ**: 「ポップ和紙（ライト）」「桜もち（パステル）」「ネオ墨色（ダーク）」「ネオ黄金の茶室（太閤仕様）」
 - **位階登録（送金のお願い風）**: 完全無料のお楽しみ機能。足軽版 → 侍大将版 → 関白版 → 太閤版へ出世できます
 
-## ビルド方法
-
-```powershell
-windres -O coff -F pe-x86-64 hideyoshi.rc -o hideyoshi.syso
-go build -ldflags="-H=windowsgui -s -w" -o hideyoshi.exe .
-```
